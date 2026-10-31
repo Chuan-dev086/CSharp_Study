@@ -1,0 +1,15 @@
+# Node/React (前端)
+node_modules/
+dist/
+.env
+
+# .NET/C# (后端)
+bin/
+obj/
+.vs/
+*.user
+
+# 系统/编辑器文件
+.DS_Store
+Thumbs.db
+.vscode/
