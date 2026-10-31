@@ -1,3 +1,0 @@
-fetch('http://localhost:5028/api/todos/1', { method: 'PUT' }).then(res => res.json()).then(console.log)
-
-fetch('http://localhost:5028/api/todos/2', { method: 'DELETE' }).then(() => console.log('删除成功'))
